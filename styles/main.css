@@ -1,0 +1,64 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+
+body {
+  font-size: 16px;
+}
+
+.wrapper {
+  width: 80%;
+  margin: 10px 10px;
+  margin-inline: auto;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 40px;
+}
+
+h1 {
+  font-weight: 900;
+  text-align: center;
+  font-size: 70px;
+  display: flex;
+  flex-direction: column;
+}
+
+p {
+  font-size: 20px;
+  text-align: center;
+  font-weight: 400;
+  padding: 15px;
+  max-width: 700px;
+}
+
+.btn-container {
+  display: flex;
+  justify-content: center;
+}
+
+.cta-btn {
+  background-color: black;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 10px;
+  font-size: 20px;
+  text-align: center;
+}
+
+.images-container {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.images-container img {
+  width: 23%;
+}/*# sourceMappingURL=main.css.map */
